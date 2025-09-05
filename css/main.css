@@ -1,0 +1,145 @@
+/* Importar las fuentes de Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Story+Script&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Configuración general del body con Epunda Slab */
+body {
+  font-family: "Epunda Slab", serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+  font-weight: 400;
+}
+
+/* Títulos principales con Story Script */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Story Script", cursive;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Títulos específicos para Bootstrap */
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Subtítulos y elementos destacados */
+.lead, .card-title, .navbar-brand {
+ font-family: "Epunda Slab", serif;
+  font-weight: 400;
+}
+
+/* Texto del navbar */
+.navbar-brand {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Texto de navegación */
+.nav-link {
+  font-family: "Epunda Slab", serif;
+  font-weight: 500;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+  overflow: hidden;
+}
+
+/* Header principal */
+.main-header {
+  background: #fff;
+  padding: 1rem 0;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.main-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #333;
+  font-family: "Story Script", cursive;
+  font-weight: 400;
+  font-size: 1.5rem;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+}
+
+.main-nav ul li {
+  margin: 0 15px;
+  text-align: center;
+}
+
+.main-nav ul li a {
+  text-decoration: none;
+  color: #555;
+  font-family: "Epunda Slab", serif;
+  font-weight: 500;
+  padding: 5px 10px;
+  transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover {
+  color: #007bff;
+}
+
+.main-nav .active {
+  color: #007bff;
+  border-bottom: 2px solid #007bff;
+}
+
+/* Footer principal */
+.main-footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+  font-family: "Epunda Slab", serif;
+}
+
+/* Texto de formularios */
+.form-control, .form-label {
+  font-family: "Epunda Slab", serif;
+}
+
+/* Botones */
+.btn {
+  font-family: "Epunda Slab", serif;
+  font-weight: 500;
+}
+
+/* Tablas */
+.table {
+  font-family: "Epunda Slab", serif;
+}
+
+/* Texto de cards */
+.card-text {
+  font-family: "Epunda Slab", serif;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .main-header .container {
+    flex-direction: column;
+  }
+}

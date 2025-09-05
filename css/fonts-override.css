@@ -1,0 +1,84 @@
+/* Override de fuentes para elementos específicos de Bootstrap */
+
+/* Títulos y subtítulos con Story Script */
+h1, h2, h3, h4, h5, h6,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6,
+.navbar-brand,
+.card-title,
+.lead {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Texto del cuerpo con Epunda Slab */
+body,
+p,
+span,
+div,
+.form-control,
+.form-label,
+.btn,
+.table,
+.card-text,
+.nav-link,
+.footer-text,
+address {
+  font-family: "Epunda Slab", serif !important;
+}
+
+/* Elementos específicos del navbar */
+.navbar-brand {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+.nav-link {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 500 !important;
+}
+
+/* Elementos de formulario */
+.form-control,
+.form-label,
+.form-select {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}
+
+/* Botones */
+.btn {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 500 !important;
+}
+
+/* Tablas */
+.table,
+.table th,
+.table td {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}
+
+/* Cards */
+.card-title {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+.card-text {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}
+
+/* Footer */
+footer,
+footer p,
+footer a,
+footer h5 {
+  font-family: "Epunda Slab", serif !important;
+}
+
+footer h5 {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}

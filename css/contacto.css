@@ -1,0 +1,58 @@
+/* Estilos para el header personalizado */
+.main-header {
+  background: #fff;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-family: "Story Script", cursive;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #333;
+  margin: 0;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-family: "Epunda Slab", serif;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: #007bff;
+}
+
+/* Títulos en la página de contacto */
+main h2 {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+main .lead {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}
+
+/* Títulos de las tarjetas */
+.card h3 {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Texto de las tarjetas */
+.card p {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}

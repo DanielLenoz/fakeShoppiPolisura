@@ -1,0 +1,66 @@
+/* Estilos para la sección de video */
+.video-section {
+  padding: 3rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.video-section h2 {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Contenedor del Video */
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+  height: 0;
+  overflow: hidden;
+  max-width: 100%;
+  background: #000;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.cardEffect {
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardEffect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(27, 211, 211, 0.5);
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Títulos en la página de servicios */
+#product-catalog h2,
+#additional-services h2 {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Texto descriptivo */
+#product-catalog .lead,
+#additional-services .lead {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}
+
+/* Títulos de las tarjetas de servicios */
+.card-title {
+  font-family: "Story Script", cursive !important;
+  font-weight: 400 !important;
+}
+
+/* Texto de las tarjetas */
+.card-text {
+  font-family: "Epunda Slab", serif !important;
+  font-weight: 400 !important;
+}
